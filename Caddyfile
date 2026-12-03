@@ -1,5 +1,5 @@
 # App domains
-oci.dev.app.myjourneywings.com {
+myjourneywings.com {
     reverse_proxy mjw_app:3000
 }
 
